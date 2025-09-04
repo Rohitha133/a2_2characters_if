@@ -1,0 +1,16 @@
+<div class="card">
+  <div class="left">
+    <input class="n" type="text" placeholder="Enter character name" [(ngModel)]="name">
+    <button class="n1" (click)="check()">click me</button>
+  </div>
+  <div class="right">
+    @if(url=='')
+    {
+      <p>Enter either shinchan or doremon</p>
+    }
+    @else{
+      <img [src]="url" height="300">
+    }
+  </div>
+</div>
+<!-- card has left right -->
